@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b172f">
+  <title>ObjectRain — Catch. Collect. Repeat. | Cassian Studios</title>
+  <meta name="description" content="Catch falling 3D objects, beat the clock, unlock an ever-growing collection and take on new challenges in ObjectRain for iPhone. Find gameplay tips and support.">
+  <meta property="og:title" content="ObjectRain | Cassian Studios">
+  <meta property="og:description" content="Catch the right objects. Beat the clock. Build your collection.">
+  <meta property="og:image" content="https://cassianstudiosco.github.io/objectrain/icon.png">
+  <meta property="og:url" content="https://cassianstudiosco.github.io/objectrain/">
+  <link rel="canonical" href="https://cassianstudiosco.github.io/objectrain/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1326;
+      --panel: #14243d;
+      --border: #2d4059;
+      --ink: #f5f7ff;
+      --secondary: #bccade;
+      --mint: #6ce7d0;
+      --gold: #ffdc68;
+      --width: 1100px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--mint); text-underline-offset: 4px; }
+    a:hover { color: #fff; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+    img { display: block; max-width: 100%; height: auto; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { line-height: 1.15; }
+    h1 { font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 850; letter-spacing: -.073em; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.45rem); letter-spacing: -.04em; }
+    h3 { font-size: 1.19rem; letter-spacing: -.02em; }
+    .wrap { width: min(calc(100% - 48px), var(--width)); margin-inline: auto; }
+    .site-nav {
+      border-bottom: 1px solid #263a55;
+      background: #0b1326;
+    }
+    .nav-inner { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { color: var(--ink); text-decoration: none; font-size: 1rem; font-weight: 750; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { font-size: .93rem; color: var(--secondary); text-decoration: none; }
+    .nav-links a:hover { color: var(--mint); }
+    .hero { overflow: hidden; background: radial-gradient(ellipse at 78% 38%, #193b75 0%, #101e3a 47%, #0b1326 80%); }
+    .hero-inner {
+      min-height: 540px;
+      display: grid;
+      grid-template-columns: 1fr .86fr;
+      gap: 52px;
+      align-items: center;
+      padding-block: 70px;
+    }
+    .hero-copy { max-width: 600px; }
+    .platform { color: var(--secondary); font-size: .93rem; font-weight: 600; margin-bottom: 15px; }
+    .tagline { font-size: clamp(1.33rem, 3vw, 1.85rem); color: var(--mint); font-weight: 750; margin-top: 10px; letter-spacing: -.02em; }
+    .hero-desc { color: var(--secondary); font-size: 1.075rem; margin-top: 17px; max-width: 480px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 26px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 11px 20px; border-radius: 12px; font-size: .98rem; font-weight: 750; text-decoration: none; background: var(--mint); color: #081c25; }
+    .button:hover { background: #a0f3e4; color: #081c25; }
+    .release { color: var(--gold); margin-top: 16px; font-weight: 600; font-size: .95rem; }
+    .hero-art { max-width: 405px; width: 100%; justify-self: center; border-radius: 22%; overflow: hidden; box-shadow: 0 25px 70px #0006, 0 0 0 1px #5f9aff50; }
+    .hero-art img { width: 100%; }
+    .section { padding-block: 62px; }
+    .section-intro { color: var(--secondary); max-width: 650px; margin-top: 12px; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+    .card { border: 1px solid var(--border); background: var(--panel); border-radius: 17px; padding: 24px; }
+    .card h3 { margin-bottom: 9px; color: var(--ink); }
+    .card p { color: var(--secondary); font-size: .97rem; }
+    .card .feature-stat { color: var(--gold); font-weight: 800; font-size: 1.65rem; margin: 1px 0 11px; line-height: 1.2; letter-spacing: -.03em; }
+    .season-strip { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 36px; background: linear-gradient(125deg, #162d46, #113837); border: 1px solid #365568; border-radius: 22px; padding: 32px; }
+    .season-strip p { color: var(--secondary); margin-top: 12px; }
+    .season-art { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: start; }
+    .season-art img { border-radius: 22%; width: 100%; box-shadow: 0 7px 20px #0004; }
+    .season-art span { display: block; text-align: center; color: #d4e7e7; font-size: .82rem; margin-top: 9px; }
+    .help-grid { display: grid; grid-template-columns: 1.25fr .85fr; gap: 20px; align-items: start; margin-top: 24px; }
+    .faq { border: 1px solid var(--border); border-radius: 17px; background: var(--panel); padding-inline: 22px; }
+    details { padding-block: 16px; border-bottom: 1px solid var(--border); }
+    details:last-child { border-bottom: 0; }
+    summary { font-weight: 680; cursor: pointer; line-height: 1.4; }
+    details p { color: var(--secondary); font-size: .95rem; margin: 11px 0 3px; }
+    .support-card h3 { color: var(--gold); margin-bottom: 12px; }
+    .support-card p { margin-bottom: 14px; }
+    .email { overflow-wrap: anywhere; font-size: .95rem; margin-top: 12px; }
+    .footer { border-top: 1px solid var(--border); padding: 25px 0; color: var(--secondary); font-size: .9rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    @media (max-width: 780px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 30px; padding-block: 44px; min-height: 0; }
+      .hero-art { max-width: 320px; justify-self: start; }
+      .section { padding-block: 42px; }
+      .features { grid-template-columns: 1fr 1fr; }
+      .season-strip, .help-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: calc(100% - 32px); }
+      .nav-inner { min-height: 62px; align-items: center; }
+      .brand { font-size: .94rem; }
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: .85rem; }
+      .hero-inner { gap: 26px; padding-block: 32px 38px; }
+      .hero-art { max-width: 264px; }
+      .hero-desc { font-size: 1rem; }
+      .features { grid-template-columns: 1fr; gap: 12px; margin-top: 20px; }
+      .card { padding: 20px; }
+      .season-strip { padding: 22px; gap: 22px; }
+      .season-art { gap: 8px; }
+      .faq { padding-inline: 16px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../">Cassian Studios</a>
+      <div class="nav-links">
+        <a href="#features">How to play</a>
+        <a href="#support">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="platform">A 3D collection game for iPhone</p>
+          <h1>ObjectRain</h1>
+          <p class="tagline">Catch. Collect. Repeat.</p>
+          <p class="hero-desc">Duck, rocket, apple, teddy bear — you never know what might rain down next. Tap the right falling objects, finish each challenge before time runs out, and unlock a collection full of surprises.</p>
+          <div class="actions">
+            <a class="button" href="#features">Explore the game</a>
+            <a href="#support">Get support</a>
+          </div>
+          <!-- Replace this status with a real App Store link once the app is released. -->
+          <p class="release">Coming soon to the App Store</p>
+        </div>
+        <div class="hero-art">
+          <img src="icon.png" alt="ObjectRain app artwork featuring a yellow rubber duck, flying rocket, red apple and orange die." width="1024" height="1024" fetchpriority="high">
+        </div>
+      </div>
+    </header>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Every level is a new challenge.</h2>
+      <p class="section-intro">Match the objects shown at the top of the screen. Stay focused as objects tumble, fall faster or look more alike. The collection grows as you play.</p>
+      <div class="features">
+        <article class="card">
+          <p class="feature-stat">+2 seconds</p>
+          <h3>Keep your streak</h3>
+          <p>Every three consecutive correct catches add two seconds to the clock. Avoid the wrong objects and keep your combo going.</p>
+        </article>
+        <article class="card">
+          <p class="feature-stat">4 new objects</p>
+          <h3>Grow your collection</h3>
+          <p>Win five levels to unlock four more objects while uncollected items remain. Explore animals, food, toys, tools and much more.</p>
+        </article>
+        <article class="card">
+          <p class="feature-stat">30 stars</p>
+          <h3>Spin for a boost</h3>
+          <p>Earn star reward spins and save pre-level buffs for tricky challenges. Extra starting time, slower falls and more can help.</p>
+        </article>
+        <article class="card">
+          <h3>Changing challenges</h3>
+          <p>Discover new objects, distinguish lookalikes and contend with heavy rain, fast drops and stormy conditions.</p>
+        </article>
+        <article class="card">
+          <h3>Power-ups &amp; rewards</h3>
+          <p>Use consumable power-ups to freeze or slow the rain, recover time and more. Optional rewarded ads can offer bonus spins.</p>
+        </article>
+        <article class="card">
+          <h3>Find your personal best</h3>
+          <p>Track collection progress and personal statistics. Unlock achievements and compare your performance with Game Center leaderboards.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="seasons-title">
+      <div class="season-strip">
+        <div>
+          <h2 id="seasons-title">A forecast for every season.</h2>
+          <p>Seasonal themes, backgrounds and objects keep the game fresh throughout the year. Look out for festive surprises and changing app icons.</p>
+        </div>
+        <div class="season-art">
+          <div><img src="spring.png" alt="Spring-themed ObjectRain app icon" width="1024" height="1024" loading="lazy"><span>Spring</span></div>
+          <div><img src="halloween.png" alt="Halloween-themed ObjectRain app icon" width="1024" height="1024" loading="lazy"><span>Halloween</span></div>
+          <div><img src="christmas.png" alt="Christmas-themed ObjectRain app icon" width="1024" height="1024" loading="lazy"><span>Christmas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Help &amp; support</h2>
+      <div class="help-grid">
+        <div class="faq">
+          <details open>
+            <summary>How do I play?</summary>
+            <p>The first-time tutorial introduces the target bar and catching objects. Tap only the requested falling models and collect all the required items before the timer expires.</p>
+          </details>
+          <details>
+            <summary>Why can the first launch take a little longer?</summary>
+            <p>ObjectRain prepares its 3D assets when you first open the game. Allow the loading screen to finish before starting your first level.</p>
+          </details>
+          <details>
+            <summary>How do I earn new objects and buffs?</summary>
+            <p>Earn new collection packs through successful levels. Every 30 stars unlocks a buff spin. Select available pre-game buffs before a level, or save them for later.</p>
+          </details>
+          <details>
+            <summary>Can I turn off sound or haptics?</summary>
+            <p>Yes. Open the Sound &amp; Haptics settings from the home screen menu or the pause menu to adjust volume, sound effects, haptics, rain ambience and countdown alerts.</p>
+          </details>
+          <details>
+            <summary>How do I report an issue with Game Center or a reward?</summary>
+            <p>Check your network connection and Game Center sign-in. If the problem continues, contact us with the level, what happened and your iOS version.</p>
+          </details>
+        </div>
+        <aside class="card support-card">
+          <h3>Contact Cassian Studios</h3>
+          <p>Questions, feedback, or an issue with ObjectRain? Tell us your device model, iOS version, app version and a brief description of the problem. Screenshots are helpful.</p>
+          <a class="button" href="mailto:cassianstudiosco@gmail.com?subject=ObjectRain%20Support">Email support</a>
+          <p class="email"><a href="mailto:cassianstudiosco@gmail.com?subject=ObjectRain%20Support">cassianstudiosco@gmail.com</a></p>
+          <a href="../privacy.html">View Privacy Policy</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Cassian Studios. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="../">All apps</a>
+        <a href="../support.html">Studio support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
