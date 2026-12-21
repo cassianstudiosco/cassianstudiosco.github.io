@@ -43,7 +43,8 @@
     "additionalLink": {
       "label": "Original physical game",
       "url": "https://www.thegamecrafter.com/games/the-path1"
-    }
+    },
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a0/76/bea07677-bead-fcc4-0072-b5b82fc3ecd6/Placeholder.mill/360x360bb.png"
   },
   {
     "id": "mybaseballsim",
@@ -152,7 +153,8 @@
     "description": "A dice battle game from Cassian Studios.",
     "category": "Games",
     "status": "comingSoon",
-    "websiteURL": "https://cassianstudiosco.github.io/siegedicebattle/"
+    "websiteURL": "https://cassianstudiosco.github.io/siegedicebattle/",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/34/d2/5f34d259-e9dd-5951-5da4-e0859ee7e135/Placeholder.mill/360x360bb.png"
   },
   {
     "id": "pencilgames",

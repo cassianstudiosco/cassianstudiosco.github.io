@@ -28,6 +28,7 @@
     if (!app) return;
     if (!mount.dataset.localIcon) add(app.artworkUrl512 || app.artworkUrl100, 'app icon', 'store-icon');
     for (const [key, device] of [['screenshotUrls','iPhone'],['ipadScreenshotUrls','iPad']]) {
+      if (mount.hasAttribute('data-keep')) continue;
       if (device === 'iPhone' && supplied.length && app[key]?.length) supplied.forEach(img=>img.closest('a')?.remove());
       (app[key] || []).forEach((url,i) => add(url, device + ' screenshot ' + (i+1), device === 'iPad' ? 'wide' : 'phone'));
     }

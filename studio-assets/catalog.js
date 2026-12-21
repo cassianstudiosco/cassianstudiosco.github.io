@@ -41,6 +41,7 @@
         img.src=row.artworkUrl512;
       }
     };
+    if (!byId.size) return;
     const script=document.createElement('script');
     script.src='https://itunes.apple.com/lookup?country=us&id='+[...byId.keys()].join(',')+'&callback=renderStudioIcons';
     document.head.append(script);
