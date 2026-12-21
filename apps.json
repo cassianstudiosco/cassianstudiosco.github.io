@@ -155,14 +155,5 @@
     "status": "comingSoon",
     "websiteURL": "https://cassianstudiosco.github.io/siegedicebattle/",
     "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/34/d2/5f34d259-e9dd-5951-5da4-e0859ee7e135/Placeholder.mill/360x360bb.png"
-  },
-  {
-    "id": "pencilgames",
-    "name": "Pencil Games: On the Go",
-    "initials": "PG",
-    "description": "Pocket-sized pencil games for iOS.",
-    "category": "Games",
-    "status": "comingSoon",
-    "websiteURL": "https://cassianstudiosco.github.io/pencilgames/"
   }
 ]
