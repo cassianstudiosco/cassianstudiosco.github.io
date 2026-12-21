@@ -1,0 +1,136 @@
+[
+  {
+    "id": "wdchords",
+    "name": "WDChords",
+    "description": "Compose chord progressions, arrange song sections, write lyrics and export your ideas.",
+    "category": "Music",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/WDChords/",
+    "initials": "WD",
+    "appStoreURL": "https://apps.apple.com/app/wdchords/id6801517601",
+    "artworkURL": "https://cassianstudiosco.github.io/studio-assets/wdchords/logo.webp",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/wdchords/icon.webp"
+  },
+  {
+    "id": "objectrain",
+    "name": "ObjectRain",
+    "description": "Catch the right falling 3D objects, beat the clock, earn stars and grow your collection.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/objectrain/",
+    "initials": "OB",
+    "artworkURL": "https://cassianstudiosco.github.io/objectrain/icon.png",
+    "iconURL": "https://cassianstudiosco.github.io/objectrain/icon.png"
+  },
+  {
+    "id": "itsbeenaday",
+    "name": "It’s Been a Day",
+    "description": "Navigate unexpected everyday situations in a humorous, choice-driven story. Your responses shape what happens next.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/itsbeenaday/",
+    "initials": "ID",
+    "artworkURL": "https://cassianstudiosco.github.io/studio-assets/itsbeenaday/main-street.webp"
+  },
+  {
+    "id": "thepath",
+    "name": "The Path: Card Game",
+    "description": "Race a rival hiker to the summit using Onward, Hazard and Object cards.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/thepath/",
+    "initials": "TP",
+    "additionalLink": {
+      "label": "Original physical game",
+      "url": "https://www.thegamecrafter.com/games/the-path1"
+    }
+  },
+  {
+    "id": "mybaseballsim",
+    "name": "My Baseball Simulator",
+    "description": "Build a roster, manage games and guide your baseball franchise through the season.",
+    "category": "Games",
+    "status": "listed",
+    "websiteURL": "https://cassianstudiosco.github.io/myfreebaseballsim/",
+    "initials": "BS",
+    "iconURL": "https://cassianstudiosco.github.io/myfreebaseballsim/app-icon.png"
+  },
+  {
+    "id": "cascadecatch",
+    "name": "Cascade Catch",
+    "description": "Drop balls, hit multipliers and reach the target in a physics-based puzzle game.",
+    "category": "Games",
+    "status": "listed",
+    "websiteURL": "https://cassianstudiosco.github.io/cascadecatch/",
+    "initials": "CC"
+  },
+  {
+    "id": "picksee",
+    "name": "Picksee",
+    "description": "Create polls, gather opinions and see what people choose.",
+    "category": "Everyday",
+    "status": "listed",
+    "websiteURL": "https://cassianstudiosco.github.io/picksee/",
+    "initials": "P"
+  },
+  {
+    "id": "battledots",
+    "name": "Battle Dots Clash",
+    "description": "Every move costs something.",
+    "category": "Games",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/battledots/index.html",
+    "initials": "BD",
+    "appStoreURL": "https://apps.apple.com/app/battledotsclash/id6766715290"
+  },
+  {
+    "id": "sortcubes",
+    "name": "Sort Cubes",
+    "description": "A satisfying color-sorting puzzle game.",
+    "category": "Games",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/sortcubes/",
+    "initials": "SC",
+    "appStoreURL": "https://apps.apple.com/ca/app/sort-cubes/id6757131496"
+  },
+  {
+    "id": "spelltiles",
+    "name": "Spell with Tiles",
+    "description": "Build words, place tiles and master the board.",
+    "category": "Games",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/spelltiles/",
+    "initials": "ST",
+    "appStoreURL": "https://apps.apple.com/us/app/spell-with-tiles/id6762381446"
+  },
+  {
+    "id": "dailyphoto",
+    "name": "ItsMyDailyPhotoApp",
+    "description": "Capture every moment and see the story unfold.",
+    "category": "Everyday",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/itsmyphotosapp/",
+    "initials": "DP",
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmydailyphotoapp/id6746698999"
+  },
+  {
+    "id": "budget",
+    "name": "ItsMyBudgetApp",
+    "description": "Track expenses simply.",
+    "category": "Everyday",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/itsmybudgetapp/",
+    "initials": "B",
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmybudgetapp/id6739760573"
+  },
+  {
+    "id": "library",
+    "name": "ItsMyLibraryApp",
+    "description": "Make every book count.",
+    "category": "Everyday",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/itsmylibraryapp/",
+    "initials": "L",
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmylibraryapp/id6742328661"
+  }
+]
