@@ -50,7 +50,7 @@
     "name": "My Baseball Simulator",
     "description": "Build a roster, manage games and guide your baseball franchise through the season.",
     "category": "Games",
-    "status": "listed",
+    "status": "comingSoon",
     "websiteURL": "https://cassianstudiosco.github.io/myfreebaseballsim/",
     "initials": "BS",
     "iconURL": "https://cassianstudiosco.github.io/myfreebaseballsim/app-icon.png"
@@ -60,18 +60,20 @@
     "name": "Cascade Catch",
     "description": "Drop balls, hit multipliers and reach the target in a physics-based puzzle game.",
     "category": "Games",
-    "status": "listed",
+    "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/cascadecatch/",
-    "initials": "CC"
+    "initials": "CC",
+    "appStoreURL": "https://apps.apple.com/app/id6778835889"
   },
   {
     "id": "picksee",
     "name": "Picksee",
     "description": "Create polls, gather opinions and see what people choose.",
     "category": "Everyday",
-    "status": "listed",
+    "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/picksee/",
-    "initials": "P"
+    "initials": "P",
+    "appStoreURL": "https://apps.apple.com/app/id6778519086"
   },
   {
     "id": "battledots",
@@ -132,5 +134,33 @@
     "websiteURL": "https://cassianstudiosco.github.io/itsmylibraryapp/",
     "initials": "L",
     "appStoreURL": "https://apps.apple.com/ca/app/itsmylibraryapp/id6742328661"
+  },
+  {
+    "id": "thisgameisstupid",
+    "name": "This Game Is Stupid",
+    "initials": "GS",
+    "description": "A puzzle game from Cassian Studios.",
+    "category": "Games",
+    "status": "available",
+    "websiteURL": "https://cassianstudiosco.github.io/thisgameisstupid/",
+    "appStoreURL": "https://apps.apple.com/app/id6805030487"
+  },
+  {
+    "id": "siegedicebattle",
+    "name": "SiegeDiceBattle",
+    "initials": "SD",
+    "description": "A dice battle game from Cassian Studios.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/siegedicebattle/"
+  },
+  {
+    "id": "pencilgames",
+    "name": "Pencil Games: On the Go",
+    "initials": "PG",
+    "description": "Pocket-sized pencil games for iOS.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/pencilgames/"
   }
 ]

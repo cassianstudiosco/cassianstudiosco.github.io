@@ -11,6 +11,7 @@
   const anchor = (label,url,cls) => { const u=safeURL(url); if(!u)return null; const a=el("a",cls,label); a.href=u; return a; };
   function card(app){
     const item=el("article","app-card"), top=el("div","card-top"), title=el("div","card-title");
+    item.dataset.appId=app.id;
     const image=safeURL(app.iconURL||app.artworkURL);
     if(image){const img=el("img","card-image");img.src=image;img.alt="";img.loading="lazy";if(app.id==="wdchords")img.classList.add("wdchords");img.addEventListener("error",()=>img.replaceWith(el("div","monogram",app.initials||app.name.slice(0,2))));top.append(img);}
     else { const mon=el("div","monogram",app.initials||app.name.slice(0,2));const tone={Games:"games",Music:"music",Everyday:"everyday"}[app.category];if(tone)mon.classList.add("tone-"+tone);mon.setAttribute("aria-hidden","true");top.append(mon);}
@@ -28,5 +29,20 @@
     for(const app of apps)(app.status==="comingSoon"?upcoming:active).append(card(app));
     document.getElementById("catalog-apps").replaceChildren(active);
     document.getElementById("catalog-upcoming").replaceChildren(upcoming);
+    const byId = new Map(apps.filter(a=>!a.iconURL && a.appStoreURL).map(a=>[a.appStoreURL.split('/id').pop(),a.id]));
+    window.renderStudioIcons = data => {
+      for (const row of data.results || []) {
+        const id = byId.get(String(row.trackId));
+        const target = [...document.querySelectorAll('.app-card')].find(el=>el.dataset.appId===id)?.querySelector('.monogram');
+        if (!target || !row.artworkUrl512) continue;
+        const img=el('img','card-image');
+        img.alt='';
+        img.onload=()=>target.replaceWith(img);
+        img.src=row.artworkUrl512;
+      }
+    };
+    const script=document.createElement('script');
+    script.src='https://itunes.apple.com/lookup?country=us&id='+[...byId.keys()].join(',')+'&callback=renderStudioIcons';
+    document.head.append(script);
   }).catch(()=>{ /* Static catalog remains visible. */ });
 })();
