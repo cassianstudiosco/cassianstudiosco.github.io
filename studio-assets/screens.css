@@ -1,0 +1,7 @@
+.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:16px;margin:24px auto;max-width:1100px}
+.screens a{display:block;align-self:center;padding:0;background:none;max-width:100%;margin:auto}
+.screens img,.app-art{display:block;width:100%;height:auto;max-height:none;border-radius:14px;object-fit:contain;margin:auto}
+.screens a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.app-art{max-width:112px;margin:20px auto}
+.screens a:hover img{box-shadow:0 4px 16px #0003}
+@media(max-width:540px){.screens{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.screens .wide{grid-column:1/-1}}
