@@ -45,7 +45,7 @@
       "label": "Original physical game",
       "url": "https://www.thegamecrafter.com/games/the-path1"
     },
-    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a0/76/bea07677-bead-fcc4-0072-b5b82fc3ecd6/Placeholder.mill/360x360bb.png"
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/thepath.png"
   },
   {
     "id": "mybaseballsim",
@@ -65,7 +65,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/cascadecatch/",
     "initials": "CC",
-    "appStoreURL": "https://apps.apple.com/app/id6778835889"
+    "appStoreURL": "https://apps.apple.com/app/id6778835889",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/cascadecatch.jpg"
   },
   {
     "id": "picksee",
@@ -75,7 +76,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/picksee/",
     "initials": "P",
-    "appStoreURL": "https://apps.apple.com/app/id6778519086"
+    "appStoreURL": "https://apps.apple.com/app/id6778519086",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/picksee.jpg"
   },
   {
     "id": "battledots",
@@ -85,7 +87,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/battledots/index.html",
     "initials": "BD",
-    "appStoreURL": "https://apps.apple.com/app/battledotsclash/id6766715290"
+    "appStoreURL": "https://apps.apple.com/app/battledotsclash/id6766715290",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/battledots.jpg"
   },
   {
     "id": "sortcubes",
@@ -95,7 +98,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/sortcubes/",
     "initials": "SC",
-    "appStoreURL": "https://apps.apple.com/ca/app/sort-cubes/id6757131496"
+    "appStoreURL": "https://apps.apple.com/ca/app/sort-cubes/id6757131496",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/sortcubes.jpg"
   },
   {
     "id": "spelltiles",
@@ -105,7 +109,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/spelltiles/",
     "initials": "ST",
-    "appStoreURL": "https://apps.apple.com/us/app/spell-with-tiles/id6762381446"
+    "appStoreURL": "https://apps.apple.com/us/app/spell-with-tiles/id6762381446",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/spelltiles.jpg"
   },
   {
     "id": "dailyphoto",
@@ -115,7 +120,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/itsmyphotosapp/",
     "initials": "DP",
-    "appStoreURL": "https://apps.apple.com/ca/app/itsmydailyphotoapp/id6746698999"
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmydailyphotoapp/id6746698999",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/dailyphoto.jpg"
   },
   {
     "id": "budget",
@@ -125,7 +131,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/itsmybudgetapp/",
     "initials": "B",
-    "appStoreURL": "https://apps.apple.com/ca/app/itsmybudgetapp/id6739760573"
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmybudgetapp/id6739760573",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/budget.jpg"
   },
   {
     "id": "library",
@@ -135,7 +142,8 @@
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/itsmylibraryapp/",
     "initials": "L",
-    "appStoreURL": "https://apps.apple.com/ca/app/itsmylibraryapp/id6742328661"
+    "appStoreURL": "https://apps.apple.com/ca/app/itsmylibraryapp/id6742328661",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/library.jpg"
   },
   {
     "id": "thisgameisstupid",
@@ -145,7 +153,8 @@
     "category": "Games",
     "status": "available",
     "websiteURL": "https://cassianstudiosco.github.io/thisgameisstupid/",
-    "appStoreURL": "https://apps.apple.com/app/id6805030487"
+    "appStoreURL": "https://apps.apple.com/app/id6805030487",
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/thisgameisstupid.jpg"
   },
   {
     "id": "siegedicebattle",
@@ -155,6 +164,6 @@
     "category": "Games",
     "status": "comingSoon",
     "websiteURL": "https://cassianstudiosco.github.io/siegedicebattle/",
-    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/34/d2/5f34d259-e9dd-5951-5da4-e0859ee7e135/Placeholder.mill/360x360bb.png"
+    "iconURL": "https://cassianstudiosco.github.io/studio-assets/catalog-icons/siegedicebattle.png"
   }
 ]
