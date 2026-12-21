@@ -1,0 +1,92 @@
+name: Import catalog icons
+on:
+  push:
+    branches: [catalog-icon-import]
+    paths: [.github/workflows/import-catalog-icons.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy original App Store artwork into the site
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, time, urllib.parse, urllib.request
+          catalog_path = pathlib.Path("apps.json")
+          entries = json.loads(catalog_path.read_text())
+          root = "https://cassianstudiosco.github.io/"
+          out = pathlib.Path("studio-assets/catalog-icons")
+          out.mkdir(parents=True, exist_ok=True)
+          def apple_url(url):
+              p = urllib.parse.urlsplit(url)
+              return p.scheme == "https" and (p.hostname or "").endswith(".mzstatic.com") and not p.username and not p.password
+          def get(url, max_bytes):
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent":"Cassian Studios Catalog artwork importer/1.0"})
+                      with urllib.request.urlopen(req, timeout=12) as res:
+                          data = res.read(max_bytes + 1)
+                          if len(data) > max_bytes: raise ValueError("response too large")
+                          return data, res.geturl()
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(1 + attempt)
+          def lookup(track_id):
+              for country in ["us", "ca"]:
+                  query = urllib.parse.urlencode({"id":track_id,"country":country,"entity":"software"})
+                  data, _ = get("https://itunes.apple.com/lookup?" + query, 2_000_000)
+                  for item in json.loads(data).get("results", []):
+                      if str(item.get("trackId")) == track_id:
+                          for key in ("artworkUrl512", "artworkUrl100", "artworkUrl60"):
+                              candidate = item.get(key, "")
+                              if apple_url(candidate): return candidate
+              raise ValueError("App Store artwork not found")
+          successes = []
+          failures = []
+          for entry in entries:
+              app_id = entry["id"]
+              if not re.fullmatch(r"[a-z0-9-]+", app_id):
+                  failures.append(app_id + ": invalid ID")
+                  continue
+              old = entry.get("iconURL") or ""
+              if old.startswith(root) and pathlib.Path(urllib.parse.urlsplit(old).path.lstrip("/")).is_file():
+                  print("Already hosted:", app_id)
+                  continue
+              try:
+                  if apple_url(old):
+                      source = old
+                  else:
+                      store = entry.get("appStoreURL") or ""
+                      match = re.search(r"\bid([0-9]+)(?:[/?#]|$)", store)
+                      if not match: raise ValueError("no App Store ID or supplied artwork")
+                      source = lookup(match.group(1))
+                  data, final = get(source, 4_000_000)
+                  if not apple_url(final): raise ValueError("not an Apple artwork URL")
+                  if data.startswith(b"\x89PNG\r\n\x1a\n"): ext = "png"
+                  elif data.startswith(b"\xff\xd8\xff"): ext = "jpg"
+                  elif data.startswith(b"RIFF") and data[8:12] == b"WEBP": ext = "webp"
+                  else: raise ValueError("unsupported image encoding")
+                  path = out / (app_id + "." + ext)
+                  path.write_bytes(data)
+                  entry["iconURL"] = root + path.as_posix()
+                  successes.append(app_id)
+                  print("Hosted:", app_id, path, len(data))
+              except Exception as exc:
+                  failures.append(app_id + ": " + str(exc))
+          catalog_path.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n")
+          print("Imported:", ", ".join(successes) or "none")
+          print("Unresolved:", "; ".join(failures) or "none")
+          if not successes:
+              raise SystemExit("No new original icons were imported")
+          PY
+      - name: Save validated artwork to the import branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- apps.json studio-assets/catalog-icons
+          git diff --cached --quiet && exit 0
+          git commit -m "Host original app catalog icons"
+          git push origin HEAD:catalog-icon-import
