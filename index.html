@@ -1,11 +1,29 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore original mobile apps and games from Cassian Studios."><meta name="theme-color" content="#101729"><title>Cassian Studios — Apps &amp; Games</title><link rel="stylesheet" href="studio-assets/studio.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore original mobile apps and games from Cassian Studios."><meta name="theme-color" content="#101729"><title>Cassian Studios — Apps &amp; Games</title><link rel="stylesheet" href="studio-assets/studio.css"><style>.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.showcase{width:100%;max-width:420px;min-width:0;justify-self:center}
+.show-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:24px;box-shadow:0 16px 35px #14223922;overscroll-behavior-x:contain}
+.show-track::-webkit-scrollbar{display:none}
+.show-slide{flex:0 0 100%;min-width:0;position:relative;aspect-ratio:1;scroll-snap-align:start;scroll-snap-stop:always;background:#101d36}
+.show-slide:focus-visible{outline:3px solid white;outline-offset:-6px}
+.show-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.show-slide div{position:absolute;inset:auto 0 0;padding:18% 6% 6%;background:linear-gradient(transparent,#071326ef);color:white}
+.show-slide span{font-size:.74rem;text-transform:uppercase;letter-spacing:.11em;font-weight:700}
+.show-slide strong{display:block;font-size:1.5rem;line-height:1.15;margin-top:4px}
+.show-dots{display:flex;justify-content:center;margin-top:6px}
+.show-dots button{display:grid;place-items:center;background:none;border:0;padding:0;width:32px;height:44px;cursor:pointer}
+.show-dots button:before{content:"";width:10px;height:10px;border-radius:50%;background:#a3b2c9}
+.show-dots button[aria-current=true]:before{background:#3668b9;transform:scale(1.24)}
+@media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr)}}</style><script defer src="studio-assets/showcase.js"></script></head>
 <body>
 <header class="topbar"><nav class="shell nav" aria-label="Main navigation"><a class="brand" href="./"><img src="images/logo.png" alt="" width="46" height="46" onerror="this.hidden=true"><span>Cassian <strong>Studios</strong></span></a><div class="navlinks"><a href="#apps">Explore apps</a><a href="#coming-soon">Coming soon</a><a href="privacy.html">Privacy</a></div></nav></header>
 <main>
-<section class="hero shell"><div class="hero-copy"><p class="eyebrow">Independent mobile apps &amp; games</p><h1>Make something.<br>Play something.<br><span>Enjoy the day.</span></h1><p>Discover creative tools, everyday essentials, and original games from Cassian Studios.</p><a class="button primary large" href="#apps">Explore our apps ↓</a></div><div class="hero-visual">
-<div class="hero-art day-art"><img src="studio-assets/itsbeenaday/the-rook.webp" alt="The Rook toy shop on an autumn evening in Vetter Grove"><div><span>Coming soon</span><strong>It’s Been a Day</strong></div></div>
-<div class="hero-art rain-art"><img src="objectrain/icon.png" alt="ObjectRain artwork" loading="eager"><span>ObjectRain</span></div>
+<section class="hero shell"><div class="hero-copy"><p class="eyebrow">Independent mobile apps &amp; games</p><h1>Make something.<br>Play something.<br><span>Enjoy the day.</span></h1><p>Discover creative tools, everyday essentials, and original games from Cassian Studios.</p><a class="button primary large" href="#apps">Explore our apps ↓</a></div><div class="showcase" role="region" aria-label="Featured apps" aria-roledescription="carousel">
+<div class="show-track" id="show-track">
+<a href="itsbeenaday/" class="show-slide" aria-label="It’s Been a Day"><img src="studio-assets/itsbeenaday/the-rook.webp" alt="The Rook toy shop on an autumn evening in Vetter Grove" fetchpriority="high"><div><span>Coming soon</span><strong>It’s Been a Day</strong></div></a>
+<a href="objectrain/" class="show-slide" aria-label="ObjectRain"><img src="objectrain/icon.png" alt="Yellow rubber duck, rocket, apple and die"><div><span>Coming soon</span><strong>ObjectRain</strong></div></a>
+<a href="WDChords/" class="show-slide" aria-label="WDChords"><img src="studio-assets/wdchords/icon.webp" alt="WDChords app artwork"><div><span>Music</span><strong>WDChords</strong></div></a>
+</div>
+<div class="show-dots" role="group" aria-label="Choose featured app"><button type="button" aria-controls="show-track" aria-label="Show It’s Been a Day" aria-current="true"></button><button type="button" aria-controls="show-track" aria-label="Show ObjectRain" aria-current="false"></button><button type="button" aria-controls="show-track" aria-label="Show WDChords" aria-current="false"></button></div>
 </div></section>
 <section class="shell feature" aria-labelledby="featured"><div class="feature-copy"><p class="eyebrow">Featured app</p><img class="wd-logo" src="studio-assets/wdchords/logo.webp" alt="WDChords logo"><h2 id="featured">From your first chord to a new song.</h2><p>Create progressions, customize your chord pads, arrange verses and choruses, add lyrics and export your ideas with WDChords.</p><div class="actions"><a class="button primary" href="https://apps.apple.com/app/wdchords/id6801517601">Download on the App Store ↗</a><a class="button outline light" href="WDChords/">Learn more</a></div></div><div class="screens" aria-label="WDChords screenshots"><img src="studio-assets/wdchords/WDChords_02_Compose.webp" alt="WDChords chord composer screen"><img src="studio-assets/wdchords/WDChords_04_Arrange.webp" alt="WDChords song arrangement screen"></div></section>
 <section class="shell section" id="apps"><div class="section-heading"><h2>Explore our apps</h2><p>Tools for creativity, life, and play.</p></div><div id="catalog-apps" class="app-grid"><article class="app-card"><div class="card-top"><div class="monogram tone-games">GS</div><div class="card-title"><p class="category">Games</p><h3>This Game Is Stupid</h3></div></div><p class="summary">A puzzle game from Cassian Studios.</p><div class="card-actions"><a class="button primary" href="https://apps.apple.com/app/id6805030487">App Store ↗</a><a class="button outline" href="thisgameisstupid/">Learn more</a></div></article>
