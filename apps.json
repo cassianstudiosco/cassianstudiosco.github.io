@@ -23,6 +23,17 @@
     "iconURL": "https://cassianstudiosco.github.io/objectrain/icon.png"
   },
   {
+    "id": "diceforgeevolution",
+    "name": "Dice Forge Evolution",
+    "description": "Build a team of three fighters, battle through 14 arenas, collect shards and evolve your dice from D4 to D20.",
+    "category": "Games",
+    "status": "comingSoon",
+    "websiteURL": "https://cassianstudiosco.github.io/diceforgeevolution/",
+    "initials": "DF",
+    "artworkURL": "https://cassianstudiosco.github.io/diceforgeevolution/icon.webp",
+    "iconURL": "https://cassianstudiosco.github.io/diceforgeevolution/icon.webp"
+  },
+  {
     "id": "itsbeenaday",
     "name": "It’s Been a Day",
     "description": "Life rarely goes according to plan. In this choice-driven game, navigate friendships, office mishaps, and unexpected encounters in Vetter Grove, one day at a time.",
